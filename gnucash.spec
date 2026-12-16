@@ -15,8 +15,8 @@
 
 Summary:	Application to keep track of your finances
 Name:		gnucash
-Version:	5.16
-Release:	4
+Version:	5.17
+Release:	1
 License:	GPLv2+
 Group:		Office
 Url:		https://www.gnucash.org/
